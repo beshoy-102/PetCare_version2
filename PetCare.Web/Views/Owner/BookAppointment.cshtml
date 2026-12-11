@@ -1,0 +1,16 @@
+@{ ViewData["Title"] = "Book Appointment"; }
+<h3 class="page-title">Book an Appointment</h3><p class="text-muted">Request a regular or emergency appointment.</p>
+<div class="row"><div class="col-lg-8"><div class="card card-soft p-4">
+<form data-demo="Appointment request sent (demo)" data-redirect="/Owner/MyAppointments"><div class="row g-3">
+  <div class="col-md-6"><label class="form-label">Pet</label><select class="form-select"><option>Max (Dog)</option><option>Luna (Cat)</option></select></div>
+  <div class="col-md-6"><label class="form-label">Appointment type</label><select class="form-select" id="apptType"><option value="Regular">Regular</option><option value="Emergency">Emergency</option></select></div>
+  <div class="col-md-6" id="vetBox"><label class="form-label">Veterinarian</label><select class="form-select"><option>Any available</option><option>Dr. Omar Khaled - Surgery, Orthopedics</option><option>Dr. Layla Nabil - Dermatology, Internal Medicine</option></select></div>
+  <div class="col-md-6"><label class="form-label">Date &amp; time</label><input type="datetime-local" class="form-control" required /></div>
+  <div class="col-12"><label class="form-label">Reason / symptoms</label><textarea class="form-control" rows="3"></textarea></div>
+</div>
+<div class="alert alert-warning d-none mt-3" id="emgNote"><i class="bi bi-exclamation-triangle"></i> Emergency requests are assigned by the receptionist to the first available veterinarian.</div>
+<button class="btn btn-pc mt-3 px-4">Submit Request</button></form></div></div>
+<div class="col-lg-4"><div class="card card-soft p-4"><h6>Clinic hours</h6><table class="table table-sm mb-0"><tr><td>Saturday</td><td class="text-end">10:00 - 16:00</td></tr><tr><td>Sunday</td><td class="text-end">09:00 - 18:00</td></tr><tr><td>Monday</td><td class="text-end">09:00 - 18:00</td></tr><tr><td>Tuesday</td><td class="text-end">09:00 - 18:00</td></tr><tr><td>Wednesday</td><td class="text-end">09:00 - 18:00</td></tr><tr><td>Thursday</td><td class="text-end">09:00 - 18:00</td></tr><tr><td>Friday</td><td class="text-end">09:00 - 13:00</td></tr></table></div></div></div>
+@section Scripts{<script>
+document.getElementById('apptType').addEventListener('change',e=>{const em=e.target.value==='Emergency';
+ document.getElementById('vetBox').style.display=em?'none':'';document.getElementById('emgNote').classList.toggle('d-none',!em);});</script>}

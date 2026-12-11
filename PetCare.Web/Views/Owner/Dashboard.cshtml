@@ -1,0 +1,18 @@
+@{ ViewData["Title"] = "Owner Dashboard"; }
+<h3 class="page-title">Welcome back, Sara 👋</h3><p class="text-muted">Here's what's happening with your pets.</p>
+<div class="row g-3 mb-4">
+  <div class="col-md-4"><div class="card stat-card p-3 d-flex flex-row align-items-center gap-3"><div class="stat-icon bg-success-subtle text-success"><i class="bi bi-heart"></i></div><div><div class="num">2</div><small class="text-muted">Registered pets</small></div></div></div>
+  <div class="col-md-4"><div class="card stat-card p-3 d-flex flex-row align-items-center gap-3"><div class="stat-icon bg-info-subtle text-info"><i class="bi bi-calendar-check"></i></div><div><div class="num">2</div><small class="text-muted">Upcoming appointments</small></div></div></div>
+  <div class="col-md-4"><div class="card stat-card p-3 d-flex flex-row align-items-center gap-3"><div class="stat-icon bg-warning-subtle text-warning"><i class="bi bi-shield-exclamation"></i></div><div><div class="num">2</div><small class="text-muted">Vaccinations due soon</small></div></div></div>
+</div>
+<div class="row g-4">
+  <div class="col-lg-7"><div class="table-card"><div class="p-3 d-flex justify-content-between"><h5 class="mb-0">Upcoming appointments</h5><a href="/Owner/MyAppointments">View all</a></div>
+    <table class="table align-middle"><thead><tr><th>Date</th><th>Pet</th><th>Vet</th><th>Status</th></tr></thead><tbody>
+<tr><td>11 Dec 2026, 10:00 AM</td><td>Max</td><td>Dr. Omar Khaled</td><td><span class="badge text-bg-success">Confirmed</span></td></tr><tr><td>12 Dec 2026, 09:30 AM</td><td>Luna</td><td>Dr. Layla Nabil</td><td><span class="badge text-bg-success">Confirmed</span></td></tr>    </tbody></table></div></div>
+  <div class="col-lg-5">
+    <div class="card card-soft p-3 mb-3"><div class="d-flex justify-content-between"><h5>My pets</h5><a href="/Owner/MyPets">Manage</a></div>
+<a class="d-flex align-items-center gap-3 py-2 text-decoration-none text-dark" href="/Owner/PetDetails"><span class="fs-2">&#x1F436;</span><div><div class="fw-semibold">Max</div><small class="text-muted">Golden Retriever • 6y 6m</small></div></a><a class="d-flex align-items-center gap-3 py-2 text-decoration-none text-dark" href="/Owner/PetDetails"><span class="fs-2">&#x1F431;</span><div><div class="fw-semibold">Luna</div><small class="text-muted">Persian • 4y 10m</small></div></a></div>
+    <div class="card card-soft p-3"><h5>Notifications</h5>
+<div class="alert alert-warning py-2 small mb-2"><i class="bi bi-bell"></i> Max: DHPP booster due Thu, 07 Jan 2027</div><div class="alert alert-warning py-2 small mb-2"><i class="bi bi-bell"></i> Luna: FVRCP booster due Sat, 12 Dec 2026</div>      <div class="alert alert-info py-2 small mb-0"><i class="bi bi-search-heart"></i> A potential match was found for your lost report #1.</div></div>
+  </div>
+</div>

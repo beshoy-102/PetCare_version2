@@ -1,0 +1,26 @@
+@{ ViewData["Title"] = "My Lost & Found Reports"; }
+<div class="d-flex justify-content-between align-items-center mb-3"><div><h3 class="page-title">My Lost &amp; Found Reports</h3><p class="text-muted mb-0">Track your reports and potential matches</p></div>
+  <button class="btn btn-pc" data-bs-toggle="modal" data-bs-target="#newRep"><i class="bi bi-plus-lg"></i> New Report</button></div>
+  <div class="card card-soft p-4 mb-3"><div class="d-flex justify-content-between flex-wrap"><div><span class="badge text-bg-info">Lost</span> <span class="badge text-bg-warning">Open</span><h5 class="mt-2 mb-1">Report #1 - Dog (Rex)</h5></div><small class="text-muted">Mon, 07 Dec 2026</small></div>
+    <p class="mb-1">Brown Labrador with a red collar, very friendly. Last seen near the gate.</p><small class="text-muted"><i class="bi bi-geo-alt"></i> Zewail City Gate 2 - 6th of October City, Giza</small>
+<hr /><h6>Potential matches</h6>
+        <div class="d-flex align-items-center gap-3 mb-2"><div style="width:160px"><div class="match-bar"><div style="width:92%"></div></div><small>92% match</small></div>
+        <div class="flex-grow-1 small">Found report #2: Brown dog with a red collar found wandering in the garden, calm and friendly.</div><span class="badge text-bg-success">Confirmed</span></div></div>
+  <div class="card card-soft p-4 mb-3"><div class="d-flex justify-content-between flex-wrap"><div><span class="badge text-bg-info">Lost</span> <span class="badge text-bg-warning">Under Review</span><h5 class="mt-2 mb-1">Report #7 - Cat (Shadow)</h5></div><small class="text-muted">Sat, 05 Dec 2026</small></div>
+    <p class="mb-1">All-black cat, green eyes, shy.</p><small class="text-muted"><i class="bi bi-geo-alt"></i> Dokki Public Garden - Tahrir St, Dokki, Giza</small>
+<hr /><h6>Potential matches</h6>
+        <div class="d-flex align-items-center gap-3 mb-2"><div style="width:160px"><div class="match-bar"><div style="width:41%"></div></div><small>41% match</small></div>
+        <div class="flex-grow-1 small">Found report #4: Orange cat with white paws, seems to be a house pet.</div><span class="badge text-bg-danger">Rejected</span></div>        <div class="d-flex align-items-center gap-3 mb-2"><div style="width:160px"><div class="match-bar"><div style="width:63%"></div></div><small>63% match</small></div>
+        <div class="flex-grow-1 small">Found report #6: White rabbit with black ears found near the metro entrance.</div><span class="badge text-bg-warning">Pending</span></div></div>
+  <div class="card card-soft p-4 mb-3"><div class="d-flex justify-content-between flex-wrap"><div><span class="badge text-bg-info">Lost</span> <span class="badge text-bg-success">Closed</span><h5 class="mt-2 mb-1">Report #5 - Bird (Kiwi)</h5></div><small class="text-muted">Thu, 26 Nov 2026</small></div>
+    <p class="mb-1">Green parakeet escaped through a window.</p><small class="text-muted"><i class="bi bi-geo-alt"></i> Mohandessin Metro Station - Mohandessin, Giza</small>
+</div>
+<div class="modal fade" id="newRep" tabindex="-1"><div class="modal-dialog"><form class="modal-content" data-demo="Report submitted (demo)">
+  <div class="modal-header"><h5 class="modal-title">Submit a report</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+  <div class="modal-body row g-3">
+    <div class="col-md-6"><label class="form-label">Type</label><select class="form-select"><option>Lost</option><option>Found</option></select></div>
+    <div class="col-md-6"><label class="form-label">Species</label><select class="form-select"><option>Dog</option><option>Cat</option><option>Bird</option><option>Rabbit</option></select></div>
+    <div class="col-12"><label class="form-label">Location</label><select class="form-select"><option>Zewail City Gate 2</option><option>Dokki Public Garden</option><option>Sheikh Zayed Mall</option><option>Maadi Corniche</option><option>Mohandessin Metro Station</option></select></div>
+    <div class="col-12"><label class="form-label">Description</label><textarea class="form-control" rows="3"></textarea></div>
+    <div class="col-12"><label class="form-label">Photo</label><input type="file" class="form-control" /></div></div>
+  <div class="modal-footer"><button class="btn btn-pc" data-bs-dismiss="modal">Submit</button></div></form></div></div>

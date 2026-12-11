@@ -1,0 +1,63 @@
+PetCare - All routes   (run: dotnet run  ->  http://localhost:5080)
+
+Public
+Home                       /Home/Index   (or just /)
+About Us                   /Home/About
+Services                   /Home/Services
+Our Team                   /Home/Team
+Clinic Catalog             /Home/Catalog
+Research                   /Home/Research
+Lost & Found               /Home/LostFound
+Login                      /Account/Login
+Register                   /Account/Register
+
+Owner
+Dashboard                  /Owner/Dashboard
+My Pets                    /Owner/MyPets
+Pet Details                /Owner/PetDetails
+Book Appointment           /Owner/BookAppointment
+My Appointments            /Owner/MyAppointments
+Medical History            /Owner/MedicalHistory
+Vaccination Records        /Owner/VaccinationRecords
+My Reports                 /Owner/MyReports
+My Profile                 /Owner/MyProfile
+
+Veterinarian
+Dashboard                  /Veterinarian/Dashboard
+My Appointments            /Veterinarian/MyAppointments
+Pet Medical Profile        /Veterinarian/PetMedicalProfile
+Medical Records            /Veterinarian/MedicalRecordManagement
+Treatments & Prescriptions /Veterinarian/TreatmentsPrescriptions
+Vaccination Management     /Veterinarian/VaccinationManagement
+Medicine Availability      /Veterinarian/MedicineAvailability
+My Schedule                /Veterinarian/MySchedule
+
+Receptionist
+Dashboard                  /Receptionist/Dashboard
+Appointments               /Receptionist/AppointmentManagement
+Emergency Requests         /Receptionist/EmergencyRequests
+Owners & Pets Search       /Receptionist/OwnersPetsSearch
+Register Owner / Pet       /Receptionist/RegisterOwnerPet
+Check-in & Status          /Receptionist/CheckInAppointmentStatus
+Staff Availability         /Receptionist/StaffAvailability
+
+Inventory Staff
+Dashboard                  /Inventory/Dashboard
+Medication Management      /Inventory/MedicationManagement
+Vaccine Management         /Inventory/VaccineManagement
+Stock Management           /Inventory/StockManagement
+Low Stock & Expiry Alerts  /Inventory/LowStockExpiryAlerts
+
+Admin
+Dashboard                  /Admin/Dashboard
+User Management            /Admin/UserManagement
+Staff Management           /Admin/StaffManagement
+Staff Specializations      /Admin/StaffSpecializations
+Staff Schedules            /Admin/StaffScheduleManagement
+Services & Working Hours   /Admin/ClinicServicesWorkingHours
+Appointment Oversight      /Admin/AppointmentOversight
+Inventory Oversight        /Admin/InventoryOversight
+Research Publications      /Admin/ResearchPublicationsManagement
+Lost & Found Moderation    /Admin/LostFoundModeration
+Pet Matches                /Admin/PetMatchesManagement
+Reports & Statistics       /Admin/ReportsStatistics

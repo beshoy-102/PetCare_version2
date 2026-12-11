@@ -1,0 +1,18 @@
+@{ ViewData["Title"] = "Admin Dashboard"; }
+<h3 class="page-title">System Overview</h3><p class="text-muted">Clinic activity at a glance</p>
+<div class="row g-3 mb-4">
+ <div class="col-md-3"><div class="card stat-card p-3"><div class="num">12</div><small class="text-muted">Total appointments</small></div></div>
+ <div class="col-md-3"><div class="card stat-card p-3"><div class="num">4</div><small class="text-muted">Pet owners</small></div></div>
+ <div class="col-md-3"><div class="card stat-card p-3"><div class="num">5</div><small class="text-muted">Staff members</small></div></div>
+ <div class="col-md-3"><div class="card stat-card p-3"><div class="num">8</div><small class="text-muted">Registered pets</small></div></div></div>
+<div class="row g-4">
+ <div class="col-lg-6"><div class="card card-soft p-4"><h5>Appointments by status</h5>
+ <div class="mb-2"><div class="d-flex justify-content-between small"><span>Confirmed</span><span>3</span></div><div class="match-bar"><div style="width:25%"></div></div></div> <div class="mb-2"><div class="d-flex justify-content-between small"><span>Checked-in</span><span>1</span></div><div class="match-bar"><div style="width:8%"></div></div></div> <div class="mb-2"><div class="d-flex justify-content-between small"><span>Pending</span><span>4</span></div><div class="match-bar"><div style="width:33%"></div></div></div> <div class="mb-2"><div class="d-flex justify-content-between small"><span>Completed</span><span>3</span></div><div class="match-bar"><div style="width:25%"></div></div></div> <div class="mb-2"><div class="d-flex justify-content-between small"><span>Cancelled</span><span>1</span></div><div class="match-bar"><div style="width:8%"></div></div></div></div></div>
+ <div class="col-lg-6"><div class="card card-soft p-4"><h5>Lost &amp; Found summary</h5><div class="row text-center">
+  <div class="col"><div class="fs-2 fw-bold text-danger">4</div><small class="text-muted">Lost</small></div>
+  <div class="col"><div class="fs-2 fw-bold text-info">3</div><small class="text-muted">Found</small></div>
+  <div class="col"><div class="fs-2 fw-bold text-success">1</div><small class="text-muted">Matches confirmed</small></div>
+  <div class="col"><div class="fs-2 fw-bold text-warning">4</div><small class="text-muted">Open</small></div></div>
+  <hr /><a class="btn btn-outline-pc btn-sm" href="/Admin/LostFoundModeration">Moderate reports</a></div></div>
+ <div class="col-12"><div class="table-card"><div class="p-3 d-flex justify-content-between"><h5 class="mb-0">Latest appointments</h5><a href="/Admin/AppointmentOversight">View all</a></div><table class="table"><thead><tr><th>Date</th><th>Pet</th><th>Vet</th><th>Type</th><th>Status</th></tr></thead><tbody>
+<tr><td>16 Dec 2026, 10:00 AM</td><td>Coco</td><td>Dr. Youssef Ali</td><td>Regular</td><td><span class="badge text-bg-warning">Pending</span></td></tr><tr><td>14 Dec 2026, 10:00 AM</td><td>Snow</td><td>Dr. Omar Khaled</td><td>Regular</td><td><span class="badge text-bg-success">Confirmed</span></td></tr><tr><td>13 Dec 2026, 12:00 PM</td><td>Oscar</td><td>Dr. Layla Nabil</td><td>Regular</td><td><span class="badge text-bg-warning">Pending</span></td></tr><tr><td>12 Dec 2026, 09:30 AM</td><td>Luna</td><td>Dr. Layla Nabil</td><td>Regular</td><td><span class="badge text-bg-success">Confirmed</span></td></tr><tr><td>11 Dec 2026, 03:00 PM</td><td>Oscar</td><td>Dr. Layla Nabil</td><td>Emergency</td><td><span class="badge text-bg-warning">Pending</span></td></tr></tbody></table></div></div></div>

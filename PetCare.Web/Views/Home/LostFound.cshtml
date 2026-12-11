@@ -1,0 +1,95 @@
+@{ ViewData["Title"] = "Lost & Found"; }
+<div class="page-banner"><div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+  <div><h1 class="fw-bold">Lost &amp; Found Pets</h1><p class="mb-0">Help reunite pets with their families.</p></div>
+  <a class="btn btn-warning btn-lg" href="/Account/Login"><i class="bi bi-plus-circle"></i> Login to report a pet</a></div></div>
+<section class="section"><div class="container">
+  <div class="row g-2 mb-4">
+    <div class="col-md-6"><input class="form-control" placeholder="Search by species, description or location..." data-filter="#lfList" /></div>
+  </div>
+  <div class="row g-4" id="lfList">
+    <div class="col-md-6 col-lg-4 filter-item"><div class="card card-soft h-100 p-3">
+      <div class="d-flex justify-content-between"><span class="badge text-bg-info">Found</span><span class="badge text-bg-warning">Open</span></div>
+      <div class="photo-tile my-3">&#x1F407;</div>
+      <h6>Rabbit </h6><p class="small text-muted">White rabbit with black ears found near the metro entrance.</p>
+      <div class="small"><i class="bi bi-geo-alt text-pc"></i> Mohandessin Metro Station <br /><i class="bi bi-calendar"></i> Thu, 10 Dec 2026</div>
+      <button class="btn btn-sm btn-outline-pc mt-3" data-bs-toggle="modal" data-bs-target="#rep6">View details</button></div></div>
+    <div class="modal fade" id="rep6" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Report #6 - Found Rabbit</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body"><p>White rabbit with black ears found near the metro entrance.</p><ul class="list-unstyled small mb-0">
+        <li><strong>Location:</strong> Mohandessin Metro Station (Public Transport)</li><li><strong>Address:</strong> Mohandessin, Giza</li><li><strong>Date:</strong> Thu, 10 Dec 2026</li><li><strong>Status:</strong> Open</li></ul>
+        <div class="alert alert-info mt-3 mb-0 small">To contact the reporter or submit a report, please <a href="/Account/Login">login</a>.</div></div>
+    </div></div></div>
+    <div class="col-md-6 col-lg-4 filter-item"><div class="card card-soft h-100 p-3">
+      <div class="d-flex justify-content-between"><span class="badge text-bg-info">Found</span><span class="badge text-bg-warning">Open</span></div>
+      <div class="photo-tile my-3">&#x1F408;</div>
+      <h6>Cat </h6><p class="small text-muted">Orange cat with white paws, seems to be a house pet.</p>
+      <div class="small"><i class="bi bi-geo-alt text-pc"></i> Maadi Corniche <br /><i class="bi bi-calendar"></i> Wed, 09 Dec 2026</div>
+      <button class="btn btn-sm btn-outline-pc mt-3" data-bs-toggle="modal" data-bs-target="#rep4">View details</button></div></div>
+    <div class="modal fade" id="rep4" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Report #4 - Found Cat</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body"><p>Orange cat with white paws, seems to be a house pet.</p><ul class="list-unstyled small mb-0">
+        <li><strong>Location:</strong> Maadi Corniche (Street)</li><li><strong>Address:</strong> Corniche El Nile, Maadi, Cairo</li><li><strong>Date:</strong> Wed, 09 Dec 2026</li><li><strong>Status:</strong> Open</li></ul>
+        <div class="alert alert-info mt-3 mb-0 small">To contact the reporter or submit a report, please <a href="/Account/Login">login</a>.</div></div>
+    </div></div></div>
+    <div class="col-md-6 col-lg-4 filter-item"><div class="card card-soft h-100 p-3">
+      <div class="d-flex justify-content-between"><span class="badge text-bg-info">Found</span><span class="badge text-bg-success">Matched</span></div>
+      <div class="photo-tile my-3">&#x1F415;</div>
+      <h6>Dog </h6><p class="small text-muted">Brown dog with a red collar found wandering in the garden, calm and friendly.</p>
+      <div class="small"><i class="bi bi-geo-alt text-pc"></i> Dokki Public Garden <br /><i class="bi bi-calendar"></i> Tue, 08 Dec 2026</div>
+      <button class="btn btn-sm btn-outline-pc mt-3" data-bs-toggle="modal" data-bs-target="#rep2">View details</button></div></div>
+    <div class="modal fade" id="rep2" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Report #2 - Found Dog</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body"><p>Brown dog with a red collar found wandering in the garden, calm and friendly.</p><ul class="list-unstyled small mb-0">
+        <li><strong>Location:</strong> Dokki Public Garden (Park)</li><li><strong>Address:</strong> Tahrir St, Dokki, Giza</li><li><strong>Date:</strong> Tue, 08 Dec 2026</li><li><strong>Status:</strong> Matched</li></ul>
+        <div class="alert alert-info mt-3 mb-0 small">To contact the reporter or submit a report, please <a href="/Account/Login">login</a>.</div></div>
+    </div></div></div>
+    <div class="col-md-6 col-lg-4 filter-item"><div class="card card-soft h-100 p-3">
+      <div class="d-flex justify-content-between"><span class="badge text-bg-info">Lost</span><span class="badge text-bg-warning">Open</span></div>
+      <div class="photo-tile my-3">&#x1F415;</div>
+      <h6>Dog - Rex</h6><p class="small text-muted">Brown Labrador with a red collar, very friendly. Last seen near the gate.</p>
+      <div class="small"><i class="bi bi-geo-alt text-pc"></i> Zewail City Gate 2 <br /><i class="bi bi-calendar"></i> Mon, 07 Dec 2026</div>
+      <button class="btn btn-sm btn-outline-pc mt-3" data-bs-toggle="modal" data-bs-target="#rep1">View details</button></div></div>
+    <div class="modal fade" id="rep1" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Report #1 - Lost Dog</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body"><p>Brown Labrador with a red collar, very friendly. Last seen near the gate.</p><ul class="list-unstyled small mb-0">
+        <li><strong>Location:</strong> Zewail City Gate 2 (Street)</li><li><strong>Address:</strong> 6th of October City, Giza</li><li><strong>Date:</strong> Mon, 07 Dec 2026</li><li><strong>Status:</strong> Open</li></ul>
+        <div class="alert alert-info mt-3 mb-0 small">To contact the reporter or submit a report, please <a href="/Account/Login">login</a>.</div></div>
+    </div></div></div>
+    <div class="col-md-6 col-lg-4 filter-item"><div class="card card-soft h-100 p-3">
+      <div class="d-flex justify-content-between"><span class="badge text-bg-info">Lost</span><span class="badge text-bg-warning">Under Review</span></div>
+      <div class="photo-tile my-3">&#x1F408;</div>
+      <h6>Cat - Shadow</h6><p class="small text-muted">All-black cat, green eyes, shy.</p>
+      <div class="small"><i class="bi bi-geo-alt text-pc"></i> Dokki Public Garden <br /><i class="bi bi-calendar"></i> Sat, 05 Dec 2026</div>
+      <button class="btn btn-sm btn-outline-pc mt-3" data-bs-toggle="modal" data-bs-target="#rep7">View details</button></div></div>
+    <div class="modal fade" id="rep7" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Report #7 - Lost Cat</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body"><p>All-black cat, green eyes, shy.</p><ul class="list-unstyled small mb-0">
+        <li><strong>Location:</strong> Dokki Public Garden (Park)</li><li><strong>Address:</strong> Tahrir St, Dokki, Giza</li><li><strong>Date:</strong> Sat, 05 Dec 2026</li><li><strong>Status:</strong> Under Review</li></ul>
+        <div class="alert alert-info mt-3 mb-0 small">To contact the reporter or submit a report, please <a href="/Account/Login">login</a>.</div></div>
+    </div></div></div>
+    <div class="col-md-6 col-lg-4 filter-item"><div class="card card-soft h-100 p-3">
+      <div class="d-flex justify-content-between"><span class="badge text-bg-info">Lost</span><span class="badge text-bg-warning">Open</span></div>
+      <div class="photo-tile my-3">&#x1F408;</div>
+      <h6>Cat - Tiger</h6><p class="small text-muted">Orange tabby, white paws, microchipped.</p>
+      <div class="small"><i class="bi bi-geo-alt text-pc"></i> Sheikh Zayed Mall <br /><i class="bi bi-calendar"></i> Wed, 02 Dec 2026</div>
+      <button class="btn btn-sm btn-outline-pc mt-3" data-bs-toggle="modal" data-bs-target="#rep3">View details</button></div></div>
+    <div class="modal fade" id="rep3" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Report #3 - Lost Cat</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body"><p>Orange tabby, white paws, microchipped.</p><ul class="list-unstyled small mb-0">
+        <li><strong>Location:</strong> Sheikh Zayed Mall (Shopping Center)</li><li><strong>Address:</strong> Sheikh Zayed City, Giza</li><li><strong>Date:</strong> Wed, 02 Dec 2026</li><li><strong>Status:</strong> Open</li></ul>
+        <div class="alert alert-info mt-3 mb-0 small">To contact the reporter or submit a report, please <a href="/Account/Login">login</a>.</div></div>
+    </div></div></div>
+    <div class="col-md-6 col-lg-4 filter-item"><div class="card card-soft h-100 p-3">
+      <div class="d-flex justify-content-between"><span class="badge text-bg-info">Lost</span><span class="badge text-bg-success">Closed</span></div>
+      <div class="photo-tile my-3">&#x1F99C;</div>
+      <h6>Bird - Kiwi</h6><p class="small text-muted">Green parakeet escaped through a window.</p>
+      <div class="small"><i class="bi bi-geo-alt text-pc"></i> Mohandessin Metro Station <br /><i class="bi bi-calendar"></i> Thu, 26 Nov 2026</div>
+      <button class="btn btn-sm btn-outline-pc mt-3" data-bs-toggle="modal" data-bs-target="#rep5">View details</button></div></div>
+    <div class="modal fade" id="rep5" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Report #5 - Lost Bird</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body"><p>Green parakeet escaped through a window.</p><ul class="list-unstyled small mb-0">
+        <li><strong>Location:</strong> Mohandessin Metro Station (Public Transport)</li><li><strong>Address:</strong> Mohandessin, Giza</li><li><strong>Date:</strong> Thu, 26 Nov 2026</li><li><strong>Status:</strong> Closed</li></ul>
+        <div class="alert alert-info mt-3 mb-0 small">To contact the reporter or submit a report, please <a href="/Account/Login">login</a>.</div></div>
+    </div></div></div>
+  </div>
+</div></section>

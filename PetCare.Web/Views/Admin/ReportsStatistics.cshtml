@@ -1,0 +1,17 @@
+@{ ViewData["Title"] = "Reports & Statistics"; }
+<div class="d-flex justify-content-between align-items-center mb-3"><div><h3 class="page-title">Reports &amp; Statistics</h3><p class="text-muted mb-0">Summaries of clinic activity</p></div><button class="btn btn-outline-pc" data-demo-click="Report exported (demo)"><i class="bi bi-download"></i> Export</button></div>
+<div class="row g-4">
+ <div class="col-lg-6"><div class="card card-soft p-4"><h5>Appointments by veterinarian</h5>
+ <div class="mb-2"><div class="d-flex justify-content-between small"><span>Dr. Omar Khaled</span><span>6</span></div><div class="match-bar"><div style="width:50%"></div></div></div> <div class="mb-2"><div class="d-flex justify-content-between small"><span>Dr. Layla Nabil</span><span>5</span></div><div class="match-bar"><div style="width:41%"></div></div></div> <div class="mb-2"><div class="d-flex justify-content-between small"><span>Dr. Youssef Ali</span><span>1</span></div><div class="match-bar"><div style="width:8%"></div></div></div></div></div>
+ <div class="col-lg-6"><div class="card card-soft p-4"><h5>Appointments by type &amp; status</h5><table class="table table-sm mb-0"><thead><tr><th>Status</th><th>Regular</th><th>Emergency</th></tr></thead><tbody>
+<tr><td>Pending</td><td>2</td><td>2</td></tr><tr><td>Confirmed</td><td>3</td><td>0</td></tr><tr><td>Checked-in</td><td>1</td><td>0</td></tr><tr><td>Completed</td><td>2</td><td>1</td></tr><tr><td>Cancelled</td><td>1</td><td>0</td></tr></tbody></table></div></div>
+ <div class="col-lg-6"><div class="card card-soft p-4"><h5>Pets by species</h5>
+<div class="mb-2"><div class="d-flex justify-content-between small"><span>Dog</span><span>3</span></div><div class="match-bar"><div style="width:37%"></div></div></div><div class="mb-2"><div class="d-flex justify-content-between small"><span>Cat</span><span>3</span></div><div class="match-bar"><div style="width:37%"></div></div></div><div class="mb-2"><div class="d-flex justify-content-between small"><span>Bird</span><span>1</span></div><div class="match-bar"><div style="width:12%"></div></div></div><div class="mb-2"><div class="d-flex justify-content-between small"><span>Rabbit</span><span>1</span></div><div class="match-bar"><div style="width:12%"></div></div></div></div></div>
+ <div class="col-lg-6"><div class="card card-soft p-4"><h5>Lost &amp; Found statistics</h5><table class="table table-sm mb-0"><tbody>
+  <tr><td>Total reports</td><td class="text-end fw-bold">7</td></tr><tr><td>Lost / Found</td><td class="text-end">4 / 3</td></tr>
+  <tr><td>Closed or matched</td><td class="text-end">2</td></tr><tr><td>Average match score</td><td class="text-end">70%</td></tr></tbody></table></div></div>
+ <div class="col-12"><div class="card card-soft p-4"><h5>Inventory &amp; vaccination summary</h5><div class="row text-center">
+  <div class="col"><div class="fs-3 fw-bold">8</div><small class="text-muted">Vaccinations given</small></div>
+  <div class="col"><div class="fs-3 fw-bold text-danger">2</div><small class="text-muted">Overdue</small></div>
+  <div class="col"><div class="fs-3 fw-bold text-warning">4</div><small class="text-muted">Low-stock items</small></div>
+  <div class="col"><div class="fs-3 fw-bold">5</div><small class="text-muted">Medical records</small></div></div></div></div></div>

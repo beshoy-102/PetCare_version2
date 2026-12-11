@@ -1,0 +1,15 @@
+@{ ViewData["Title"] = "Veterinarian Dashboard"; }
+<h3 class="page-title">Good day, Dr. Omar 👨‍⚕️</h3><p class="text-muted">Friday, 11 December 2026</p>
+<div class="row g-3 mb-4">
+  <div class="col-md-4"><div class="card stat-card p-3 d-flex flex-row gap-3 align-items-center"><div class="stat-icon bg-info-subtle text-info"><i class="bi bi-calendar-day"></i></div><div><div class="num">3</div><small class="text-muted">Today's appointments</small></div></div></div>
+  <div class="col-md-4"><div class="card stat-card p-3 d-flex flex-row gap-3 align-items-center"><div class="stat-icon bg-success-subtle text-success"><i class="bi bi-calendar-week"></i></div><div><div class="num">1</div><small class="text-muted">Upcoming</small></div></div></div>
+  <div class="col-md-4"><div class="card stat-card p-3 d-flex flex-row gap-3 align-items-center"><div class="stat-icon bg-danger-subtle text-danger"><i class="bi bi-exclamation-octagon"></i></div><div><div class="num">1</div><small class="text-muted">Emergency cases</small></div></div></div>
+</div>
+<div class="table-card mb-4"><div class="p-3 d-flex justify-content-between"><h5 class="mb-0">Today's appointments</h5><a href="/Veterinarian/MyAppointments">All appointments</a></div>
+<table class="table align-middle"><thead><tr><th>Time</th><th>Pet</th><th>Owner</th><th>Type</th><th>Reason</th><th>Status</th><th></th></tr></thead><tbody>
+<tr><td>10:00 AM</td><td>&#x1F436; Max</td><td>Sara Hassan</td><td><span class="badge text-bg-secondary">Regular</span></td><td>Annual check-up</td><td><span class="badge text-bg-success">Confirmed</span></td>
+ <td class="text-end"><a class="btn btn-sm btn-outline-pc" href="/Veterinarian/PetMedicalProfile">Open profile</a></td></tr><tr><td>11:30 AM</td><td>&#x1F436; Bella</td><td>Mona Adel</td><td><span class="badge text-bg-secondary">Regular</span></td><td>Limping on right leg</td><td><span class="badge text-bg-info">Checked-in</span></td>
+ <td class="text-end"><a class="btn btn-sm btn-outline-pc" href="/Veterinarian/PetMedicalProfile">Open profile</a></td></tr><tr><td>01:00 PM</td><td>&#x1F436; Rocky</td><td>Karim Fathy</td><td><span class="badge text-bg-danger">Emergency</span></td><td>Ate chocolate - vomiting</td><td><span class="badge text-bg-warning">Pending</span></td>
+ <td class="text-end"><a class="btn btn-sm btn-outline-pc" href="/Veterinarian/PetMedicalProfile">Open profile</a></td></tr></tbody></table></div>
+<div class="table-card"><div class="p-3"><h5 class="mb-0">Upcoming appointments</h5></div><table class="table"><thead><tr><th>Date</th><th>Pet</th><th>Reason</th><th>Status</th></tr></thead><tbody>
+<tr><td>14 Dec 2026, 10:00 AM</td><td>Snow</td><td>Dental check</td><td><span class="badge text-bg-success">Confirmed</span></td></tr></tbody></table></div>
